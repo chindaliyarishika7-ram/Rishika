@@ -1,0 +1,142 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyMKamcKx5cSxgYgmBRfeGzc",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/chindaliyarishika7-ram/Rishika/blob/main/Py.1\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "s1 = input(\"Enter first string:\")\n",
+        "s2 = input(\"Enter second string:\")\n",
+        "#string concatenation\n",
+        "combined = s1 + s2\n",
+        "print(\"concatenated string:\", combined)\n",
+        "#string slicing\n",
+        "print(\"first three characters:\", combined[0:3])\n",
+        "print(\"character from index 2-5:\", combined[2:6])\n",
+        "#string searching\n",
+        "search = input(\"Enter text to search:\")\n",
+        "if search in combined:\n",
+        "    print(search, \"is found in the string\")\n",
+        "else:\n",
+        "    print(search, \"is not found in the string\")\n",
+        "#string reversing\n",
+        "print(\"reversing string:\", combined[::-1])"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "qJ8NjhkHB31e",
+        "outputId": "6e9c912b-3be9-4141-ff48-a8879e0d7df6"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter first string:Hemakantha\n",
+            "Enter second string:Hemakanth\n",
+            "concatenated string: HemakanthaHemakanth\n",
+            "first three characters: Hem\n",
+            "character from index 2-5: maka\n",
+            "Enter text to search:RAM\n",
+            "RAM is not found in the string\n",
+            "reversing string: htnakameHahtnakameH\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "n = int(input(\"Enter a number:\"))\n",
+        "print(\"multiplication table of\", n)\n",
+        "for i in range(1, 11):\n",
+        "    print(n, \"x\", i, \"=\", n * i)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "7arrsW8vF6r3",
+        "outputId": "c06085d3-f207-46a1-b94b-54597903afdd"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter a number:7\n",
+            "multiplication table of 7\n",
+            "7 x 1 = 7\n",
+            "7 x 2 = 14\n",
+            "7 x 3 = 21\n",
+            "7 x 4 = 28\n",
+            "7 x 5 = 35\n",
+            "7 x 6 = 42\n",
+            "7 x 7 = 49\n",
+            "7 x 8 = 56\n",
+            "7 x 9 = 63\n",
+            "7 x 10 = 70\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "n=int(input(\"Enter a number:\"))\n",
+        "if n>0:\n",
+        "   print(\"positive number\")\n",
+        "elif n<0:\n",
+        "   print(\"negative number\")\n",
+        "else:\n",
+        "   print(\"zero\")"
+      ],
+      "metadata": {
+        "id": "HRx53Dg-HMmM",
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "outputId": "6d8a0aa8-0d71-46c6-ec74-c9cc4d57b283"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter a number:0\n",
+            "zero\n"
+          ]
+        }
+      ]
+    }
+  ]
+}
